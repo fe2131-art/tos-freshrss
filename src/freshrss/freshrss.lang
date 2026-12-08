@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the FreshRSS TOS 7 Docker application.
+# File name MUST be: freshrss.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS 是一款为 TerraMaster NAS 打造的开源 RSS 订阅阅读应用：在 Web 界面中订阅源、阅读文章，并自动刷新。基于 FreshRSS 官方 Docker 镜像打包（GNU AGPL v3），内置 SQLite，单个容器即是完整安装。未预创建任何账户，也没有默认密码：首次使用时在 Web 界面完成安装向导并在那里创建您的管理员账户。其他账户的注册默认关闭，匿名访问也已关闭。订阅源每小时自动刷新两次。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS 是一款為 TerraMaster NAS 打造的開源 RSS 訂閱閱讀應用程式：在 Web 介面中訂閱來源、閱讀文章，並自動重新整理。基於 FreshRSS 官方 Docker 映像打包（GNU AGPL v3），內置 SQLite，單個容器即是完整安裝。未預先建立任何帳戶，也沒有預設密碼：首次使用時在 Web 介面完成安裝精靈並在那裡建立您的管理員帳戶。其他帳戶的註冊預設關閉，匿名存取也已關閉。訂閱來源每小時自動重新整理兩次。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS is an open-source RSS feed aggregator for your TerraMaster NAS: subscribe to feeds, read articles in the web interface, and have them refreshed automatically. Packaged from the official FreshRSS Docker image (GNU AGPL v3) with embedded SQLite, so a single container is a complete installation. No account is pre-created and there is no default password: complete the installation wizard in the web interface on first use and create your administrator account there. Registration of additional accounts is closed by default and anonymous access is off. Feeds refresh automatically twice an hour. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS는 TerraMaster NAS를 위한 오픈소스 RSS 피드 리더 앱입니다. 웹 인터페이스에서 피드를 구독하고 기사를 읽으며 자동으로 새로고침됩니다. 공식 FreshRSS Docker 이미지(GNU AGPL v3)를 기반으로 패키징되었으며 SQLite가 내장되어 단일 컨테이너로 완전한 설치가 됩니다. 미리 생성된 계정은 없으며 기본 비밀번호도 없습니다. 처음 사용할 때 웹 인터페이스에서 설치 마법사를 완료하고 관리자 계정을 만드세요. 추가 계정 등록은 기본적으로 닫혀 있고 익명 접근도 꺼져 있습니다. 피드는 시간당 두 번 자동으로 새로고침됩니다. 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS は TerraMaster NAS 向けのオープンソース RSS フィードリーダーアプリです。Web 画面でフィードを購読し、記事を読み、自動で更新できます。公式 FreshRSS Docker イメージ（GNU AGPL v3）を基にパッケージ化し、SQLite を内蔵するため単一コンテナで完結します。アカウントは事前に作成されておらず、デフォルトパスワードもありません。初回利用時に Web 画面のインストールウィザードを完了し、管理者アカウントを作成してください。追加アカウントの登録は既定で閉じられており、匿名アクセスも無効です。フィードは1時間に2回自動更新されます。データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS ist eine quelloffene RSS-Feed-Reader-App für Ihr TerraMaster NAS: Abonnieren Sie Feeds, lesen Sie Artikel in der Weboberfläche und lassen Sie sie automatisch aktualisieren. Paketiert aus dem offiziellen FreshRSS-Docker-Image (GNU AGPL v3) mit eingebettetem SQLite, sodass ein einziger Container eine vollständige Installation ist. Es ist kein Konto vorkonfiguriert und es gibt kein Standardpasswort: Schließen Sie bei der ersten Verwendung den Installationsassistenten in der Weboberfläche ab und erstellen Sie dort Ihr Administratorkonto. Die Registrierung weiterer Konten ist standardmäßig geschlossen und anonymer Zugriff ist aus. Feeds werden zweimal pro Stunde automatisch aktualisiert. Daten liegen im TOS-Datenordner; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS est une application open source de lecture de flux RSS pour votre NAS TerraMaster : abonnez-vous à des flux, lisez les articles dans l'interface web et laissez-les se mettre à jour automatiquement. Empaqueté à partir de l'image Docker officielle de FreshRSS (GNU AGPL v3) avec SQLite intégré, un seul conteneur constitue donc une installation complète. Aucun compte n'est pré-créé et il n'y a pas de mot de passe par défaut : terminez l'assistant d'installation dans l'interface web lors de la première utilisation et créez-y votre compte administrateur. L'inscription de comptes supplémentaires est fermée par défaut et l'accès anonyme est désactivé. Les flux se mettent à jour automatiquement deux fois par heure. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste de vos données NAS."
+
+[it-it]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS è un'app open source per la lettura di feed RSS per il tuo NAS TerraMaster: iscriviti ai feed, leggi gli articoli nell'interfaccia web e lasciali aggiornare automaticamente. Pacchettizzato dall'immagine Docker ufficiale di FreshRSS (GNU AGPL v3) con SQLite integrato, quindi un singolo contenitore è un'installazione completa. Nessun account è pre-creato e non esiste una password predefinita: completa la procedura guidata di installazione nell'interfaccia web al primo utilizzo e crea lì il tuo account amministratore. La registrazione di account aggiuntivi è chiusa per impostazione predefinita e l'accesso anonimo è disattivato. I feed si aggiornano automaticamente due volte all'ora. I dati sono salvati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS es una aplicación de código abierto de lectura de fuentes RSS para tu NAS TerraMaster: suscríbete a fuentes, lee artículos en la interfaz web y deja que se actualicen automáticamente. Empaquetado desde la imagen Docker oficial de FreshRSS (GNU AGPL v3) con SQLite integrado, por lo que un solo contenedor es una instalación completa. No hay ninguna cuenta precreada ni contraseña predeterminada: completa el asistente de instalación en la interfaz web en el primer uso y crea allí tu cuenta de administrador. El registro de cuentas adicionales está cerrado por defecto y el acceso anónimo está desactivado. Las fuentes se actualizan automáticamente dos veces por hora. Los datos se guardan en la carpeta de datos de TOS; haz copia de seguridad junto con el resto de datos del NAS."
+
+[hu-hu]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "A FreshRSS egy nyílt forráskódú RSS-hírcsatorna-olvasó alkalmazás a TerraMaster NAS-ához: iratkozzon fel csatornákra, olvasson cikkeket a webes felületen, és hagyja, hogy automatikusan frissüljenek. A hivatalos FreshRSS Docker-képből csomagolva (GNU AGPL v3), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Nincs előre létrehozott fiók és nincs alapértelmezett jelszó: első használatkor fejezze be a telepítővarázslót a webes felületen, és ott hozza létre rendszergazdai fiókját. További fiókok regisztrációja alapértelmezetten zárva van, és a névtelen hozzáférés ki van kapcsolva. A csatornák óránként kétszer automatikusan frissülnek. Az adatok a TOS adatkönyvtárban tárolódnak; mentse őket a NAS többi adatával együtt."
+
+[pl-pl]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS to otwartoźródłowa aplikacja do czytania kanałów RSS dla Twojego NAS TerraMaster: subskrybuj kanały, czytaj artykuły w interfejsie webowym i pozwól im odświeżać się automatycznie. Spakowane z oficjalnego obrazu Docker FreshRSS (GNU AGPL v3) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Żadne konto nie jest wstępnie utworzone i nie ma domyślnego hasła: przy pierwszym użyciu ukończ kreatora instalacji w interfejsie webowym i utwórz tam konto administratora. Rejestracja dodatkowych kont jest domyślnie zamknięta, a dostęp anonimowy jest wyłączony. Kanały odświeżają się automatycznie dwa razy na godzinę. Dane są przechowywane w folderze danych TOS; wykonaj jego kopię zapasową wraz z pozostałymi danymi NAS."
+
+[tr-tr]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS, TerraMaster NAS'ınız için açık kaynaklı bir RSS besleme okuyucu uygulamasıdır: beslemelere abone olun, makaleleri web arayüzünde okuyun ve otomatik yenilenmelerine izin verin. Gömülü SQLite ile resmi FreshRSS Docker görüntüsünden (GNU AGPL v3) paketlenmiştir, bu nedenle tek bir kapsayıcı eksiksiz bir kurulumdur. Önceden oluşturulmuş hesap yoktur ve varsayılan parola yoktur: ilk kullanımda web arayüzündeki kurulum sihirbazını tamamlayın ve yönetici hesabınızı orada oluşturun. Ek hesap kaydı varsayılan olarak kapalıdır ve anonim erişim kapalıdır. Beslemeler saatte iki kez otomatik yenilenir. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS — приложение с открытым исходным кодом для чтения RSS-лент для вашего NAS TerraMaster: подписывайтесь на ленты, читайте статьи в веб-интерфейсе и позвольте им обновляться автоматически. Упаковано из официального образа Docker FreshRSS (GNU AGPL v3) со встроенным SQLite, поэтому один контейнер — это полная установка. Учётная запись заранее не создана, пароля по умолчанию нет: при первом использовании завершите мастер установки в веб-интерфейсе и создайте там учётную запись администратора. Регистрация дополнительных учётных записей по умолчанию закрыта, анонимный доступ отключён. Ленты обновляются автоматически дважды в час. Данные хранятся в папке данных TOS; делайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "O FreshRSS é uma aplicação de código aberto de leitura de feeds RSS para o seu NAS TerraMaster: subscreva feeds, leia artigos na interface web e deixe-os atualizar automaticamente. Empacotado a partir da imagem Docker oficial do FreshRSS (GNU AGPL v3) com SQLite incorporado, pelo que um único contentor é uma instalação completa. Nenhuma conta está pré-criada e não existe palavra-passe predefinida: conclua o assistente de instalação na interface web na primeira utilização e crie aí a sua conta de administrador. O registo de contas adicionais está fechado por predefinição e o acesso anónimo está desligado. Os feeds atualizam automaticamente duas vezes por hora. Os dados são guardados na pasta de dados do TOS; faça a cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS je open-source aplikace pro čtení RSS kanálů pro váš NAS TerraMaster: odebírejte kanály, čtěte články ve webovém rozhraní a nechte je automaticky aktualizovat. Zabaleno z oficiálního Docker obrazu FreshRSS (GNU AGPL v3) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Žádný účet není předem vytvořen a neexistuje výchozí heslo: při prvním použití dokončete instalačního průvodce ve webovém rozhraní a vytvořte si tam účet správce. Registrace dalších účtů je ve výchozím nastavení uzavřena a anonymní přístup je vypnutý. Kanály se automaticky aktualizují dvakrát za hodinu. Data jsou uložena ve složce dat TOS; zálohujte ji spolu se zbytkem dat NAS."
+
+[da-dk]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS er en open source RSS-feedlæser-app til din TerraMaster NAS: abonner på feeds, læs artikler i webgrænsefladen, og lad dem opdatere automatisk. Pakket fra det officielle FreshRSS Docker-image (GNU AGPL v3) med indlejret SQLite, så en enkelt container er en komplet installation. Ingen konto er oprettet på forhånd, og der er ingen standardadgangskode: gennemfør installationsguiden i webgrænsefladen ved første brug, og opret din administratorkonto der. Registrering af yderligere konti er lukket som standard, og anonym adgang er slået fra. Feeds opdateres automatisk to gange i timen. Data gemmes i TOS-datamappen; sikkerhedskopier den sammen med resten af dine NAS-data."
+
+[nl-nl]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS is een open-source RSS-feedlezer-app voor uw TerraMaster NAS: abonneer u op feeds, lees artikelen in de webinterface en laat ze automatisch vernieuwen. Verpakt vanuit de officiële FreshRSS Docker-image (GNU AGPL v3) met ingebouwde SQLite, zodat één container een complete installatie is. Er is geen account vooraf aangemaakt en er is geen standaardwachtwoord: voltooi bij het eerste gebruik de installatiewizard in de webinterface en maak daar uw beheerdersaccount aan. Registratie van extra accounts is standaard gesloten en anonieme toegang staat uit. Feeds vernieuwen automatisch twee keer per uur. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van samen met de rest van uw NAS-gegevens."
+
+[nb-no]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS er en åpen kildekode RSS-feedleser-app for TerraMaster NAS-en din: abonner på feeds, les artikler i nettgrensesnittet, og la dem oppdateres automatisk. Pakket fra det offisielle FreshRSS Docker-bildet (GNU AGPL v3) med innebygd SQLite, så én container er en komplett installasjon. Ingen konto er opprettet på forhånd, og det finnes ikke noe standardpassord: fullfør installasjonsveiviseren i nettgrensesnittet ved første bruk, og opprett administratorkontoen din der. Registrering av ekstra kontoer er stengt som standard, og anonym tilgang er av. Feeds oppdateres automatisk to ganger i timen. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene dine."
+
+[sv-se]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS är en RSS-flödesläsarapp med öppen källkod för din TerraMaster NAS: prenumerera på flöden, läs artiklar i webbgränssnittet och låt dem uppdateras automatiskt. Paketerad från den officiella FreshRSS Docker-avbildningen (GNU AGPL v3) med inbäddad SQLite, så en enda container är en komplett installation. Inget konto är förskapat och det finns inget standardlösenord: slutför installationsguiden i webbgränssnittet vid första användning och skapa ditt administratörskonto där. Registrering av ytterligare konton är stängd som standard och anonym åtkomst är av. Flöden uppdateras automatiskt två gånger i timmen. Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av dina NAS-data."
+
+[el-gr]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "Το FreshRSS είναι μια εφαρμογή ανάγνωσης ροών RSS ανοιχτού κώδικα για το TerraMaster NAS σας: εγγραφείτε σε ροές, διαβάστε άρθρα στη διαδικτυακή διεπαφή και αφήστε τες να ανανεώνονται αυτόματα. Συσκευασμένο από την επίσημη εικόνα Docker του FreshRSS (GNU AGPL v3) με ενσωματωμένο SQLite, ώστε ένα μόνο κοντέινερ να αποτελεί πλήρη εγκατάσταση. Κανένας λογαριασμός δεν είναι προδημιουργημένος και δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης: ολοκληρώστε τον οδηγό εγκατάστασης στη διαδικτυακή διεπαφή κατά την πρώτη χρήση και δημιουργήστε εκεί τον λογαριασμό διαχειριστή σας. Η εγγραφή πρόσθετων λογαριασμών είναι κλειστή από προεπιλογή και η ανώνυμη πρόσβαση είναι απενεργοποιημένη. Οι ροές ανανεώνονται αυτόματα δύο φορές την ώρα. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS σας."
+
+[ro-ro]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS este o aplicație open-source de citire a fluxurilor RSS pentru NAS-ul dvs. TerraMaster: abonați-vă la fluxuri, citiți articole în interfața web și lăsați-le să se actualizeze automat. Ambalat din imaginea Docker oficială FreshRSS (GNU AGPL v3) cu SQLite încorporat, astfel încât un singur container este o instalare completă. Niciun cont nu este precreat și nu există o parolă implicită: finalizați expertul de instalare în interfața web la prima utilizare și creați acolo contul de administrator. Înregistrarea conturilor suplimentare este închisă în mod implicit, iar accesul anonim este oprit. Fluxurile se actualizează automat de două ori pe oră. Datele sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS."
+
+[th-th]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS คือแอปอ่านฟีด RSS แบบโอเพนซอร์สสำหรับ NAS TerraMaster ของคุณ: สมัครรับฟีด อ่านบทความในเว็บอินเทอร์เฟซ และให้ฟีดอัปเดตโดยอัตโนมัติ แพ็กเกจจากอิมเมจ Docker อย่างเป็นทางการของ FreshRSS (GNU AGPL v3) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ ไม่มีการสร้างบัญชีไว้ล่วงหน้าและไม่มีรหัสผ่านเริ่มต้น: ทำตัวช่วยติดตั้งในเว็บอินเทอร์เฟซให้เสร็จเมื่อใช้ครั้งแรกและสร้างบัญชีผู้ดูแลระบบที่นั่น การลงทะเบียนบัญชีเพิ่มเติมปิดอยู่ตามค่าเริ่มต้นและการเข้าถึงแบบไม่ระบุตัวตนปิดอยู่ ฟีดจะอัปเดตโดยอัตโนมัติชั่วโมงละสองครั้ง ข้อมูลถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือของคุณ"
+
+[vi-vn]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS là ứng dụng đọc nguồn cấp RSS mã nguồn mở cho NAS TerraMaster của bạn: đăng ký nguồn cấp, đọc bài viết trong giao diện web và để chúng tự động làm mới. Được đóng gói từ hình ảnh Docker chính thức của FreshRSS (GNU AGPL v3) với SQLite tích hợp, vì vậy một vùng chứa duy nhất là một bản cài đặt hoàn chỉnh. Không có tài khoản nào được tạo sẵn và không có mật khẩu mặc định: hoàn thành trình hướng dẫn cài đặt trong giao diện web khi sử dụng lần đầu và tạo tài khoản quản trị viên của bạn tại đó. Việc đăng ký tài khoản bổ sung bị đóng theo mặc định và quyền truy cập ẩn danh bị tắt. Nguồn cấp tự động làm mới hai lần mỗi giờ. Dữ liệu được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng với phần còn lại của dữ liệu NAS."
+
+[id-id]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS adalah aplikasi pembaca umpan RSS sumber terbuka untuk NAS TerraMaster Anda: berlangganan umpan, baca artikel di antarmuka web, dan biarkan umpan diperbarui secara otomatis. Dikemas dari image Docker resmi FreshRSS (GNU AGPL v3) dengan SQLite tertanam, sehingga satu kontainer adalah instalasi yang lengkap. Tidak ada akun yang dibuat sebelumnya dan tidak ada kata sandi default: selesaikan wizard instalasi di antarmuka web pada penggunaan pertama dan buat akun administrator Anda di sana. Pendaftaran akun tambahan ditutup secara default dan akses anonim dimatikan. Umpan diperbarui secara otomatis dua kali per jam. Data disimpan di folder data TOS; cadangkan bersama data NAS Anda lainnya."
+
+[ar-sa]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS هو تطبيق قارئ خلاصات RSS مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: اشترك في الخلاصات واقرأ المقالات في واجهة الويب ودعها تُحدَّث تلقائيًا. مُعبَّأ من صورة Docker الرسمية لـ FreshRSS (GNU AGPL v3) مع SQLite مدمج، بحيث تكون حاوية واحدة تثبيتًا كاملًا. لا يوجد حساب مُنشأ مسبقًا ولا كلمة مرور افتراضية: أكمل معالج التثبيت في واجهة الويب عند الاستخدام الأول وأنشئ حساب المسؤول هناك. تسجيل الحسابات الإضافية مغلق افتراضيًا والوصول المجهول متوقف. تُحدَّث الخلاصات تلقائيًا مرتين في الساعة. تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "FreshRSS"
+auth = "__PUBLISHER__"
+descript = "FreshRSS היא אפליקציית קריאת הזנות RSS בקוד פתוח עבור TerraMaster NAS שלך: הירשם להזנות, קרא מאמרים בממשק האינטרנט ותן להן להתעדכן אוטומטית. ארוז מתמונת ה-Docker הרשמית של FreshRSS (GNU AGPL v3) עם SQLite מוטמע, כך שמיכל אחד הוא התקנה שלמה. אין חשבון שנוצר מראש ואין סיסמת ברירת מחדל: השלם את אשף ההתקנה בממשק האינטרנט בשימוש הראשון וצור שם את חשבון המנהל שלך. הרישום של חשבונות נוספים סגור כברירת מחדל והגישה האנונימית כבויה. ההזנות מתעדכנות אוטומטית פעמיים בשעה. הנתונים מאוחסנים בתיקיית הנתונים של TOS; גבה אותה יחד עם שאר נתוני ה-NAS שלך."

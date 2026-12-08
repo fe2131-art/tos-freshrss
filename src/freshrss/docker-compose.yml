@@ -1,0 +1,55 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official FreshRSS image, latest versioned release 1.31.0
+    # (Debian variant; Apache + PHP + cron in one container).
+    image: freshrss/freshrss:1.31.0
+    container_name: __APP_ID__
+    hostname: freshrss
+    restart: unless-stopped
+    volumes:
+      # Official layout: all data (embedded SQLite database,
+      # user accounts, feed cache) in /var/www/FreshRSS/data
+      # and optional extensions in /var/www/FreshRSS/extensions.
+      # Both are subfolders of the one TOS data folder. Back
+      # the whole folder up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data/data:/var/www/FreshRSS/data
+      - /Volume1/DockerAppData/__APP_ID__/data/extensions:/var/www/FreshRSS/extensions
+    # Web interface only (port 80 inside the container).
+    ports:
+      - "18125:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Automatic feed refresh twice an hour (upstream's
+      # documented CRON_MIN; without it the bundled cron job
+      # does not start and feeds only refresh on demand).
+      - CRON_MIN=3,33
+    # No user: override — the image entrypoint runs as root,
+    # fixes data-folder permissions for the www-data web
+    # server user, and Apache drops privileges itself.
+    # No command: override — the image Entrypoint/CMD boots
+    # cron (when CRON_MIN is set) and Apache as-is.
+    # No credentials are packaged and no account is
+    # pre-created: on first use the web interface runs the
+    # FreshRSS installation wizard, where the user creates
+    # the administrator account (embedded SQLite is the
+    # default database, so no external database is needed).
+    # Registration of additional accounts is closed by
+    # default (max_registrations=1, the admin account) and
+    # anonymous access is off; the .lang says so in all 26
+    # languages.
+    healthcheck:
+      # Upstream's own documented healthcheck (official
+      # compose file): cli/health.php probes the local API
+      # page over HTTP inside the container.
+      test: ["CMD", "cli/health.php"]
+      interval: 75s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18125
+    protocol: http
